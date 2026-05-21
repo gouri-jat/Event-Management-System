@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>EventSphere Login</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+    <style>
+        body {
+            background: #0f172a;
+            overflow-x: hidden;
+            font-family: sans-serif;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.07);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .gradient-text {
+            background: linear-gradient(to right, #06b6d4, #8b5cf6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .fade-up {
+            animation: fadeUp 1s ease;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0px);
+            }
+        }
+
+        .floating {
+            animation: floating 4s ease-in-out infinite;
+        }
+
+        @keyframes floating {
+            0% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+
+            100% {
+                transform: translateY(0px);
+            }
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #06b6d4;
+            box-shadow: 0 0 15px rgba(6, 182, 212, 0.3);
+        }
+    </style>
+</head>
+
+<body class="text-white">
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="fixed top-0 left-0 w-full z-50 glass">
+
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+            <!-- Logo -->
+            <h1 class="text-3xl font-bold gradient-text cursor-pointer">
+                EventSphere
+            </h1>
+
+            <!-- Nav Links -->
+            <ul class="hidden md:flex items-center gap-8 text-gray-300 font-medium">
+                <a href="eventIndex.html">
+                    <li class="hover:text-cyan-400 transition duration-300 cursor-pointer">
+                        Home
+                    </li>
+                </a>
+                <li class="hover:text-cyan-400 transition duration-300 cursor-pointer">
+                    Events
+                </li>
+
+                <li class="hover:text-cyan-400 transition duration-300 cursor-pointer">
+                    Categories
+                </li>
+
+                <li class="hover:text-cyan-400 transition duration-300 cursor-pointer">
+                    Contact
+                </li>
+
+            </ul>
+
+            <!-- Buttons -->
+            <div class="flex items-center gap-3">
+
+                <button
+                    class="border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-white transition duration-300 px-5 py-2 rounded-full font-semibold">
+                    Login
+                </button>
+
+                <button
+                    class="bg-cyan-500 hover:bg-cyan-400 transition duration-300 px-5 py-2 rounded-full font-semibold shadow-lg">
+                    Register
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- ================= LOGIN SECTION ================= -->
+
+    <section class="min-h-screen flex items-center justify-center px-6 pt-36 pb-20 relative">
+
+        <!-- Background Glow -->
+        <div class="absolute top-0 left-0 w-72 h-72 bg-cyan-500/20 rounded-full blur-3xl"></div>
+
+        <div class="absolute bottom-0 right-0 w-72 h-72 bg-purple-500/20 rounded-full blur-3xl"></div>
+
+        <div class="max-w-6xl w-full grid lg:grid-cols-2 gap-16 items-center relative z-10">
+
+            <!-- Left Side -->
+
+            <div class="hidden lg:block floating">
+
+                <p class="text-cyan-400 tracking-[4px] font-semibold mb-4">
+                    WELCOME BACK
+                </p>
+
+                <h1 class="text-6xl font-extrabold leading-tight mb-6">
+
+                    Experience
+                    <span class="gradient-text">
+                        Amazing Events
+                    </span>
+
+                </h1>
+
+                <p class="text-gray-400 text-lg leading-8 mb-10 max-w-xl">
+
+                    Join thousands of users discovering concerts,
+                    workshops, gaming tournaments, conferences,
+                    and unforgettable experiences.
+
+                </p>
+
+                <!-- Event Card -->
+
+                <div class="glass rounded-[30px] p-5 w-fit shadow-2xl">
+
+                    <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=1200&auto=format&fit=crop"
+                        class="w-[450px] h-[300px] object-cover rounded-3xl" />
+
+                </div>
+
+            </div>
+
+            <!-- Right Side -->
+
+            <div class="glass rounded-[35px] p-8 md:p-12 fade-up shadow-2xl">
+
+                <!-- Top -->
+
+                <div class="mb-10">
+
+                    <h2 class="text-4xl font-bold mb-3">
+                        Login Account
+                    </h2>
+
+                    <p class="text-gray-400">
+                        Enter your credentials to continue
+                    </p>
+
+                </div>
+
+                <!-- Form -->
+
+                <form class="space-y-6">
+
+                    <!-- Email -->
+
+                    <div>
+
+                        <label class="block text-gray-300 mb-3">
+                            Email Address
+                        </label>
+
+                        <div class="relative">
+
+                            <i class="fa-solid fa-envelope absolute left-5 top-1/2 -translate-y-1/2 text-gray-400"></i>
+
+                            <input type="email" placeholder="Enter your email"
+                                class="w-full bg-[#111827] border border-gray-700 rounded-2xl py-4 pl-14 pr-5 text-white" />
+
+                        </div>
+
+                    </div>
+
+                    <!-- Password -->
+
+                    <div>
+
+                        <label class="block text-gray-300 mb-3">
+                            Password
+                        </label>
+
+                        <div class="relative">
+
+                            <i class="fa-solid fa-lock absolute left-5 top-1/2 -translate-y-1/2 text-gray-400"></i>
+
+                            <input type="password" placeholder="Enter your password"
+                                class="w-full bg-[#111827] border border-gray-700 rounded-2xl py-4 pl-14 pr-5 text-white" />
+
+                        </div>
+
+                    </div>
+
+                    <!-- Remember -->
+
+                    <div class="flex items-center justify-between flex-wrap gap-4">
+
+                        <label class="flex items-center gap-3 text-gray-400 cursor-pointer">
+
+                            <input type="checkbox" class="accent-cyan-500">
+
+                            Remember Me
+
+                        </label>
+
+                        <a href="./eventUI.html" class="text-cyan-400 hover:text-cyan-300 transition duration-300">
+
+                            Forgot Password?
+
+                        </a>
+
+                    </div>
+
+                    <!-- Button -->
+
+                    <button
+                        class="w-full bg-cyan-500 hover:bg-cyan-400 transition duration-300 py-4 rounded-2xl text-lg font-semibold shadow-xl">
+
+                        Login
+
+                    </button>
+
+                </form>
+
+                <!-- Divider -->
+
+                <div class="flex items-center gap-4 my-8">
+
+                    <div class="flex-1 h-[1px] bg-gray-700"></div>
+
+                    <span class="text-gray-400">
+                        OR
+                    </span>
+
+                    <div class="flex-1 h-[1px] bg-gray-700"></div>
+
+                </div>
+
+                <!-- Social Login -->
+
+                <div class="grid sm:grid-cols-2 gap-4">
+
+                    <button
+                        class="border border-gray-700 hover:border-cyan-400 hover:text-cyan-400 transition duration-300 py-4 rounded-2xl font-semibold">
+
+                        <i class="fa-brands fa-google mr-2"></i>
+
+                        Google
+
+                    </button>
+
+                    <button
+                        class="border border-gray-700 hover:border-cyan-400 hover:text-cyan-400 transition duration-300 py-4 rounded-2xl font-semibold">
+
+                        <i class="fa-brands fa-github mr-2"></i>
+
+                        Github
+
+                    </button>
+
+                </div>
+
+                <!-- Bottom Text -->
+
+                <p class="text-center text-gray-400 mt-8">
+
+                    Don’t have an account?
+
+                    <span class="text-cyan-400 hover:text-cyan-300 transition duration-300 cursor-pointer">
+
+                        Register Now
+
+                    </span>
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="border-t border-gray-800 py-12 px-6 bg-[#0b1220]">
+
+        <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-10">
+
+            <!-- About -->
+
+            <div>
+
+                <h2 class="text-3xl font-bold gradient-text mb-4">
+                    EventSphere
+                </h2>
+
+                <p class="text-gray-400 leading-7">
+
+                    Discover concerts, conferences,
+                    workshops, gaming events and
+                    unforgettable experiences.
+
+                </p>
+
+            </div>
+
+            <!-- Links -->
+
+            <div>
+
+                <h3 class="text-xl font-semibold mb-5">
+                    Quick Links
+                </h3>
+
+                <ul class="space-y-3 text-gray-400">
+
+                    <li class="hover:text-cyan-400 transition duration-300 cursor-pointer">
+                        Home
+                    </li>
+
+                    <li class="hover:text-cyan-400 transition duration-300 cursor-pointer">
+                        Events
+                    </li>
+
+                    <li class="hover:text-cyan-400 transition duration-300 cursor-pointer">
+                        Categories
+                    </li>
+
+                    <li class="hover:text-cyan-400 transition duration-300 cursor-pointer">
+                        Contact
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Categories -->
+
+            <div>
+
+                <h3 class="text-xl font-semibold mb-5">
+                    Categories
+                </h3>
+
+                <ul class="space-y-3 text-gray-400">
+
+                    <li class="hover:text-cyan-400 transition duration-300 cursor-pointer">
+                        Concerts
+                    </li>
+
+                    <li class="hover:text-cyan-400 transition duration-300 cursor-pointer">
+                        Tech Events
+                    </li>
+
+                    <li class="hover:text-cyan-400 transition duration-300 cursor-pointer">
+                        Workshops
+                    </li>
+
+                    <li class="hover:text-cyan-400 transition duration-300 cursor-pointer">
+                        Gaming
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Social -->
+
+            <div>
+
+                <h3 class="text-xl font-semibold mb-5">
+                    Follow Us
+                </h3>
+
+                <div class="flex items-center gap-5 text-2xl text-gray-400">
+
+                    <i class="fa-brands fa-instagram hover:text-pink-400 transition duration-300 cursor-pointer"></i>
+
+                    <i class="fa-brands fa-linkedin hover:text-cyan-400 transition duration-300 cursor-pointer"></i>
+
+                    <i class="fa-brands fa-twitter hover:text-blue-400 transition duration-300 cursor-pointer"></i>
+
+                    <i class="fa-brands fa-youtube hover:text-red-400 transition duration-300 cursor-pointer"></i>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Bottom -->
+
+        <div class="border-t border-gray-800 mt-10 pt-6 text-center text-gray-500">
+
+            © 2026 EventSphere. All rights reserved.
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

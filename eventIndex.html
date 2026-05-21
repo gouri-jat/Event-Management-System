@@ -1,0 +1,480 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EventSphere</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
+  <link rel="stylesheet" href="Login.html">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #0f172a;
+      overflow-x: hidden;
+      font-family: sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .gradient-text {
+      background: linear-gradient(to right, #06b6d4, #8b5cf6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .event-card {
+      transition: all 0.4s ease;
+    }
+
+    .event-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .floating {
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0px);
+      }
+
+      50% {
+        transform: translateY(-10px);
+      }
+
+      100% {
+        transform: translateY(0px);
+      }
+    }
+
+    .fade-up {
+      animation: fadeUp 1s ease;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0px);
+      }
+    }
+  </style>
+</head>
+
+<body class="text-white">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 left-0 w-full z-50 glass">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+      <h1 class="text-3xl font-bold gradient-text cursor-pointer">
+        EventSphere
+      </h1>
+
+      <ul class="hidden md:flex items-center gap-8 text-gray-300 font-medium">
+        <li class="hover:text-cyan-400 transition duration-300 cursor-pointer">Home</li>
+        
+        <li class="hover:text-cyan-400 transition duration-300 cursor-pointer">Events</li>
+        <li class="hover:text-cyan-400 transition duration-300 cursor-pointer">Categories</li>
+        <li class="hover:text-cyan-400 transition duration-300 cursor-pointer">Contact</li>
+      </ul>
+
+      <div class="flex items-center gap-3">
+  <a href="Login.html">
+        <button class="border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-white transition duration-300 px-5 py-2 rounded-full font-semibold">
+          Login 
+          
+        </button>
+</a>
+        <button class="bg-cyan-500 hover:bg-cyan-400 transition duration-300 px-5 py-2 rounded-full font-semibold shadow-lg">
+          Register
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="min-h-screen flex items-center px-6 pt-32 pb-20">
+
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center w-full">
+
+      <!-- Left Content -->
+      <div class="fade-up">
+
+        <p class="text-cyan-400 tracking-widest font-semibold mb-4">
+          MODERN EVENT PLATFORM
+        </p>
+
+        <h1 class="text-5xl md:text-6xl xl:text-7xl font-extrabold leading-tight mb-6">
+          Discover <span class="gradient-text">Amazing</span>
+          Events Around You
+        </h1>
+
+        <p class="text-gray-400 text-lg leading-8 mb-8 max-w-xl">
+          Find concerts, tech conferences, workshops, business meetups,
+          gaming competitions and more with a modern event experience.
+        </p>
+
+        <div class="flex flex-wrap gap-5">
+          <button class="bg-cyan-500 hover:bg-cyan-400 transition duration-300 px-8 py-3 rounded-full font-semibold shadow-xl">
+            Browse Events
+          </button>
+
+          <button class="border border-gray-500 hover:border-cyan-400 hover:text-cyan-400 transition duration-300 px-8 py-3 rounded-full font-semibold">
+            Learn More
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Image -->
+      <div class="relative floating">
+
+        <div class="absolute -top-10 -left-10 w-40 h-40 bg-cyan-500/20 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 right-0 w-52 h-52 bg-purple-500/20 rounded-full blur-3xl"></div>
+
+        <div class="glass rounded-[30px] p-5 relative overflow-hidden shadow-2xl">
+
+          <img
+            src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=1200&auto=format&fit=crop"
+            alt="Music Event"
+            class="w-full h-[450px] object-cover rounded-3xl"
+          />
+
+          <div class="absolute bottom-10 left-10 glass px-6 py-4 rounded-2xl">
+            <h3 class="text-xl font-bold mb-1">Music Festival 2026</h3>
+            <p class="text-gray-300 text-sm">
+              25+ Artists • Live Concert
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="py-20 px-6">
+
+    <div class="max-w-7xl mx-auto">
+
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">
+          Event <span class="gradient-text">Categories</span>
+        </h2>
+
+        <p class="text-gray-400 text-lg">
+          Explore events based on your interests
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <!-- Card -->
+        <div class="glass rounded-3xl p-8 text-center hover:scale-105 transition duration-300 cursor-pointer">
+
+          <div class="w-20 h-20 rounded-full bg-cyan-500/20 flex items-center justify-center mx-auto text-cyan-400 text-3xl mb-6">
+            <i class="fa-solid fa-music"></i>
+          </div>
+
+          <h3 class="text-2xl font-bold mb-3">Concerts</h3>
+
+          <p class="text-gray-400 leading-7">
+            Live concerts and music festivals.
+          </p>
+        </div>
+
+        <div class="glass rounded-3xl p-8 text-center hover:scale-105 transition duration-300 cursor-pointer">
+
+          <div class="w-20 h-20 rounded-full bg-purple-500/20 flex items-center justify-center mx-auto text-purple-400 text-3xl mb-6">
+            <i class="fa-solid fa-code"></i>
+          </div>
+
+          <h3 class="text-2xl font-bold mb-3">Tech Events</h3>
+
+          <p class="text-gray-400 leading-7">
+            Coding contests and hackathons.
+          </p>
+        </div>
+
+        <div class="glass rounded-3xl p-8 text-center hover:scale-105 transition duration-300 cursor-pointer">
+
+          <div class="w-20 h-20 rounded-full bg-pink-500/20 flex items-center justify-center mx-auto text-pink-400 text-3xl mb-6">
+            <i class="fa-solid fa-briefcase"></i>
+          </div>
+
+          <h3 class="text-2xl font-bold mb-3">Business</h3>
+
+          <p class="text-gray-400 leading-7">
+            Startup networking and meetings.
+          </p>
+        </div>
+
+        <div class="glass rounded-3xl p-8 text-center hover:scale-105 transition duration-300 cursor-pointer">
+
+          <div class="w-20 h-20 rounded-full bg-orange-500/20 flex items-center justify-center mx-auto text-orange-400 text-3xl mb-6">
+            <i class="fa-solid fa-gamepad"></i>
+          </div>
+
+          <h3 class="text-2xl font-bold mb-3">Gaming</h3>
+
+          <p class="text-gray-400 leading-7">
+            Esports tournaments and events.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Events -->
+  <section class="py-20 px-6">
+
+    <div class="max-w-7xl mx-auto">
+
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-5 mb-16">
+
+        <div>
+          <h2 class="text-4xl md:text-5xl font-bold mb-3">
+            Featured <span class="gradient-text">Events</span>
+          </h2>
+
+          <p class="text-gray-400 text-lg">
+            Trending events happening this month.
+          </p>
+        </div>
+
+        <button class="border border-cyan-500 text-cyan-400 hover:bg-cyan-500 hover:text-white transition duration-300 px-6 py-3 rounded-full font-semibold w-fit">
+          View All
+        </button>
+      </div>
+
+      <div class="grid md:grid-cols-2 xl:grid-cols-3 gap-10">
+
+        <!-- Event Card -->
+        <div class="event-card glass rounded-3xl overflow-hidden shadow-xl">
+
+          <img
+            src="https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=1200&auto=format&fit=crop"
+            alt="Conference"
+            class="w-full h-60 object-cover"
+          />
+
+          <div class="p-7">
+
+            <div class="flex items-center justify-between mb-4 flex-wrap gap-3">
+              <span class="bg-cyan-500/20 text-cyan-400 px-4 py-1 rounded-full text-sm">
+                Conference
+              </span>
+
+              <span class="text-gray-400 text-sm">
+                <i class="fa-solid fa-calendar"></i>
+                12 June
+              </span>
+            </div>
+
+            <h3 class="text-2xl font-bold mb-3">
+              Future Tech Summit
+            </h3>
+
+            <p class="text-gray-400 leading-7 mb-6">
+              Join developers and innovators from around the world.
+            </p>
+
+            <div class="flex items-center justify-between flex-wrap gap-4">
+
+              <div class="text-gray-300 text-sm">
+                <i class="fa-solid fa-location-dot text-cyan-400 mr-1"></i>
+                New Delhi
+              </div>
+
+              <button class="bg-cyan-500 hover:bg-cyan-400 transition duration-300 px-5 py-2 rounded-full font-semibold">
+                Register
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event Card -->
+        <div class="event-card glass rounded-3xl overflow-hidden shadow-xl">
+
+          <img
+            src="https://images.unsplash.com/photo-1507874457470-272b3c8d8ee2?q=80&w=1200&auto=format&fit=crop"
+            alt="Concert"
+            class="w-full h-60 object-cover"
+          />
+
+          <div class="p-7">
+
+            <div class="flex items-center justify-between mb-4 flex-wrap gap-3">
+              <span class="bg-pink-500/20 text-pink-400 px-4 py-1 rounded-full text-sm">
+                Concert
+              </span>
+
+              <span class="text-gray-400 text-sm">
+                <i class="fa-solid fa-calendar"></i>
+                18 June
+              </span>
+            </div>
+
+            <h3 class="text-2xl font-bold mb-3">
+              Neon Music Festival
+            </h3>
+
+            <p class="text-gray-400 leading-7 mb-6">
+              Enjoy live performances and amazing crowd energy.
+            </p>
+
+            <div class="flex items-center justify-between flex-wrap gap-4">
+
+              <div class="text-gray-300 text-sm">
+                <i class="fa-solid fa-location-dot text-pink-400 mr-1"></i>
+                Mumbai
+              </div>
+
+              <button class="bg-pink-500 hover:bg-pink-400 transition duration-300 px-5 py-2 rounded-full font-semibold">
+                Register
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event Card -->
+        <div class="event-card glass rounded-3xl overflow-hidden shadow-xl">
+
+          <img
+            src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop"
+            alt="Workshop"
+            class="w-full h-60 object-cover"
+          />
+
+          <div class="p-7">
+
+            <div class="flex items-center justify-between mb-4 flex-wrap gap-3">
+              <span class="bg-orange-500/20 text-orange-400 px-4 py-1 rounded-full text-sm">
+                Workshop
+              </span>
+
+              <span class="text-gray-400 text-sm">
+                <i class="fa-solid fa-calendar"></i>
+                24 June
+              </span>
+            </div>
+
+            <h3 class="text-2xl font-bold mb-3">
+              UI/UX Design Bootcamp
+            </h3>
+
+            <p class="text-gray-400 leading-7 mb-6">
+              Learn modern UI and UX design principles.
+            </p>
+
+            <div class="flex items-center justify-between flex-wrap gap-4">
+
+              <div class="text-gray-300 text-sm">
+                <i class="fa-solid fa-location-dot text-orange-400 mr-1"></i>
+                Bangalore
+              </div>
+
+              <button class="bg-orange-500 hover:bg-orange-400 transition duration-300 px-5 py-2 rounded-full font-semibold">
+                Register
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="px-6 py-20">
+
+    <div class="max-w-5xl mx-auto glass rounded-[40px] px-8 py-16 text-center relative overflow-hidden shadow-2xl">
+
+      <div class="absolute top-0 left-0 w-52 h-52 bg-cyan-500/20 blur-3xl rounded-full"></div>
+      <div class="absolute bottom-0 right-0 w-52 h-52 bg-purple-500/20 blur-3xl rounded-full"></div>
+
+      <div class="relative z-10">
+        <h2 class="text-4xl md:text-5xl font-bold mb-6">
+          Ready To Join Amazing Events?
+        </h2>
+
+        <p class="text-gray-300 text-lg mb-8 max-w-2xl mx-auto leading-8">
+          Stay updated with upcoming events, workshops, conferences and more.
+        </p>
+
+        <button class="bg-cyan-500 hover:bg-cyan-400 transition duration-300 px-10 py-4 rounded-full text-lg font-semibold shadow-xl">
+          Get Started
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-gray-800 py-10 px-6">
+
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+
+      <h2 class="text-3xl font-bold gradient-text">
+        EventSphere
+      </h2>
+
+      <div class="flex items-center gap-6 text-2xl text-gray-400">
+        <i class="fa-brands fa-instagram hover:text-pink-400 transition duration-300 cursor-pointer"></i>
+
+        <i class="fa-brands fa-linkedin hover:text-cyan-400 transition duration-300 cursor-pointer"></i>
+
+        <i class="fa-brands fa-twitter hover:text-blue-400 transition duration-300 cursor-pointer"></i>
+
+        <i class="fa-brands fa-youtube hover:text-red-400 transition duration-300 cursor-pointer"></i>
+      </div>
+
+      <p class="text-gray-500 text-center">
+        © 2026 EventSphere. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
+<!-- ```
+
+## Bugs Fixed
+
+* Fixed navbar overlapping hero section
+* Removed horizontal scrolling issue
+* Improved responsive layout on mobile devices
+* Fixed card alignment issues
+* Improved hover animations
+* Added proper image responsiveness
+* Fixed spacing and overflow issues
+* Added better glassmorphism effect
+* Improved button responsiveness
+* Added smoother transitions and animations -->
