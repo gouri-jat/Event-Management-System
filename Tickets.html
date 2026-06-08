@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Tickets | EventSphere</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        body {
+            background: #0f172a;
+            overflow-x: hidden;
+        }
+
+        .glass {
+            background: rgba(255,255,255,0.07);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .gradient-text {
+            background: linear-gradient(to right,#06b6d4,#8b5cf6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .card-hover {
+            transition: all .35s ease;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-8px);
+        }
+
+        input:focus,
+        select:focus {
+            outline: none;
+            border-color: #06b6d4;
+            box-shadow: 0 0 15px rgba(6,182,212,.3);
+        }
+    </style>
+</head>
+
+<body class="text-white">
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="fixed top-0 left-0 w-full z-50 glass">
+
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+            <h1 class="text-3xl font-bold gradient-text">
+                EventSphere
+            </h1>
+
+            <ul class="hidden md:flex gap-8 text-gray-300 font-medium">
+                <li><a href="eventIndex.html" class="hover:text-cyan-400">Home</a></li>
+                <li><a href="eventpage.html" class="hover:text-cyan-400">Events</a></li>
+                 <li><a href="Tickets.html" class="hover:text-cyan-400">Tickets</a></li>
+                <li><a href="Categories.html" class="hover:text-cyan-400">Categories</a></li>
+                <li><a href="Contact.html" class="hover:text-cyan-400">Contact</a></li>
+            </ul>
+
+            <div class="flex gap-3">
+                <a href="login.html"
+                    class="border border-cyan-400 text-cyan-400 px-5 py-2 rounded-full hover:bg-cyan-400 hover:text-white transition">
+                    Login
+                </a>
+
+                <a href="register.html"
+                    class="bg-cyan-500 px-5 py-2 rounded-full hover:bg-cyan-400 transition">
+                    Register
+                </a>
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- ================= HERO EVENT ================= -->
+
+    <section class="pt-36 px-6 pb-16 relative">
+
+        <div class="absolute top-0 left-0 w-80 h-80 bg-cyan-500/20 blur-3xl rounded-full"></div>
+        <div class="absolute top-20 right-0 w-80 h-80 bg-purple-500/20 blur-3xl rounded-full"></div>
+
+        <div class="max-w-7xl mx-auto relative z-10">
+
+            <div class="glass rounded-[35px] overflow-hidden">
+
+                <img
+                    src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=1400"
+                    alt="Event Banner"
+                    class="w-full h-[350px] object-cover">
+
+                <div class="p-8">
+
+                    <span
+                        class="bg-cyan-500/20 text-cyan-400 px-4 py-2 rounded-full">
+                        Music Festival
+                    </span>
+
+                    <h1 class="text-5xl font-extrabold mt-6 mb-4">
+                        Neon Beats Festival 2026
+                    </h1>
+
+                    <p class="text-gray-400 text-lg mb-6 max-w-3xl">
+                        Experience the biggest music festival of the year with
+                        world-class artists, live performances, food courts,
+                        and unforgettable moments.
+                    </p>
+
+                    <div class="flex flex-wrap gap-8 text-gray-300">
+
+                        <span>
+                            <i class="fa-solid fa-calendar text-cyan-400 mr-2"></i>
+                            25 June 2026
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-location-dot text-cyan-400 mr-2"></i>
+                            Mumbai, India
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-users text-cyan-400 mr-2"></i>
+                            5000+ Attendees
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= TICKET TYPES ================= -->
+
+    <section class="px-6 pb-20">
+
+        <div class="max-w-7xl mx-auto">
+
+            <h2 class="text-5xl font-bold text-center mb-14">
+
+                Choose Your
+                <span class="gradient-text">
+                    Ticket
+                </span>
+
+            </h2>
+
+            <div class="grid md:grid-cols-3 gap-8">
+
+                <!-- Standard -->
+
+                <div class="glass rounded-3xl p-8 card-hover">
+
+                    <h3 class="text-3xl font-bold mb-4">
+                        Standard
+                    </h3>
+
+                    <h2 class="text-5xl font-bold text-cyan-400 mb-6">
+                        ₹999
+                    </h2>
+
+                    <ul class="space-y-4 text-gray-400 mb-8">
+                        <li>✔ Event Entry</li>
+                        <li>✔ Digital Pass</li>
+                        <li>✔ Seating Access</li>
+                    </ul>
+
+                    <button
+                        class="w-full bg-cyan-500 py-3 rounded-xl">
+                        Select
+                    </button>
+
+                </div>
+
+                <!-- Premium -->
+
+                <div
+                    class="glass rounded-3xl p-8 border border-cyan-500 scale-105">
+
+                    <span
+                        class="bg-cyan-500 text-white px-4 py-1 rounded-full text-sm">
+                        Most Popular
+                    </span>
+
+                    <h3 class="text-3xl font-bold mt-5 mb-4">
+                        Premium
+                    </h3>
+
+                    <h2 class="text-5xl font-bold text-cyan-400 mb-6">
+                        ₹1999
+                    </h2>
+
+                    <ul class="space-y-4 text-gray-400 mb-8">
+                        <li>✔ Front Zone Access</li>
+                        <li>✔ Complimentary Drinks</li>
+                        <li>✔ Fast Entry</li>
+                    </ul>
+
+                    <button
+                        class="w-full bg-cyan-500 py-3 rounded-xl">
+                        Select
+                    </button>
+
+                </div>
+
+                <!-- VIP -->
+
+                <div class="glass rounded-3xl p-8 card-hover">
+
+                    <h3 class="text-3xl font-bold mb-4">
+                        VIP
+                    </h3>
+
+                    <h2 class="text-5xl font-bold text-purple-400 mb-6">
+                        ₹4999
+                    </h2>
+
+                    <ul class="space-y-4 text-gray-400 mb-8">
+                        <li>✔ VIP Lounge</li>
+                        <li>✔ Meet & Greet</li>
+                        <li>✔ Premium Seating</li>
+                    </ul>
+
+                    <button
+                        class="w-full bg-purple-500 py-3 rounded-xl">
+                        Select
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= BOOKING SECTION ================= -->
+
+    <section class="px-6 pb-24">
+
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-3 gap-8">
+
+            <!-- Booking Form -->
+
+            <div class="lg:col-span-2 glass rounded-[35px] p-10">
+
+                <h2 class="text-4xl font-bold mb-8">
+                    Book Your Ticket
+                </h2>
+
+                <form class="space-y-6">
+
+                    <div class="grid md:grid-cols-2 gap-6">
+
+                        <input
+                            type="text"
+                            placeholder="Full Name"
+                            class="bg-[#111827] border border-gray-700 rounded-2xl p-4">
+
+                        <input
+                            type="email"
+                            placeholder="Email Address"
+                            class="bg-[#111827] border border-gray-700 rounded-2xl p-4">
+
+                        <input
+                            type="tel"
+                            placeholder="Phone Number"
+                            class="bg-[#111827] border border-gray-700 rounded-2xl p-4">
+
+                        <select
+                            class="bg-[#111827] border border-gray-700 rounded-2xl p-4 text-gray-400">
+
+                            <option>Select Ticket Type</option>
+                            <option>Standard - ₹999</option>
+                            <option>Premium - ₹1999</option>
+                            <option>VIP - ₹4999</option>
+
+                        </select>
+
+                        <input
+                            type="number"
+                            placeholder="Number of Tickets"
+                            class="bg-[#111827] border border-gray-700 rounded-2xl p-4 md:col-span-2">
+
+                    </div>
+
+                    <button
+                        class="w-full bg-cyan-500 hover:bg-cyan-400 py-4 rounded-2xl text-lg font-semibold transition">
+
+                        Proceed To Payment
+
+                    </button>
+
+                </form>
+
+            </div>
+
+            <!-- Summary -->
+
+            <div class="glass rounded-[35px] p-8 h-fit">
+
+                <h3 class="text-3xl font-bold mb-8">
+                    Booking Summary
+                </h3>
+
+                <div class="space-y-5 text-gray-300">
+
+                    <div class="flex justify-between">
+                        <span>Event</span>
+                        <span>Neon Beats</span>
+                    </div>
+
+                    <div class="flex justify-between">
+                        <span>Ticket</span>
+                        <span>Premium</span>
+                    </div>
+
+                    <div class="flex justify-between">
+                        <span>Quantity</span>
+                        <span>2</span>
+                    </div>
+
+                    <div class="flex justify-between">
+                        <span>Price</span>
+                        <span>₹3998</span>
+                    </div>
+
+                    <div class="flex justify-between">
+                        <span>Service Fee</span>
+                        <span>₹99</span>
+                    </div>
+
+                </div>
+
+                <div class="border-t border-gray-700 mt-8 pt-8">
+
+                    <div class="flex justify-between items-center">
+
+                        <span class="text-2xl font-bold">
+                            Total
+                        </span>
+
+                        <span
+                            class="text-3xl font-bold text-cyan-400">
+                            ₹4097
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div
+                    class="mt-8 bg-cyan-500/10 border border-cyan-500/20 rounded-2xl p-5">
+
+                    <p class="text-gray-300 text-sm leading-6">
+
+                        <i class="fa-solid fa-shield-halved text-cyan-400 mr-2"></i>
+
+                        Secure booking powered by EventSphere.
+                        Your payment information remains protected.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+      <footer class="border-t border-white/10 bg-slate-950/80 backdrop-blur-xl">
+
+        <div class="max-w-7xl mx-auto px-6 py-7">
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10">
+
+                <!-- Brand -->
+                <div>
+
+                    <div class="flex items-center gap-3 mb-5">
+
+                        <div class="w-11 h-11 rounded-2xl bg-cyan-500 flex items-center justify-center">
+                            <i class="fa-solid fa-calendar-days text-white"></i>
+                        </div>
+
+                        <h2 class="text-2xl font-black text-white">
+                            Event<span class="text-cyan-400">Hub</span>
+                        </h2>
+
+                    </div>
+
+                    <p class="text-gray-400 leading-relaxed text-sm">
+                        Modern event management platform for discovering concerts,
+                        conferences, workshops, festivals, and networking events.
+                    </p>
+
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+
+                    <h3 class="text-lg font-bold text-white mb-5">
+                        Quick Links
+                    </h3>
+
+                    <div class="space-y-3 text-gray-400 text-sm">
+
+                        <a href="eventIndex.html" class="block hover:text-cyan-400 transition">
+                            Home
+                        </a>
+
+                        <a href="eventpage.html" class="block hover:text-cyan-400 transition">
+                            Events
+                        </a>
+                         <a href="Tickets.html" class="block hover:text-cyan-400 transition">
+                            Tickets
+                        </a>
+
+                        <a href="Categories.html" class="block hover:text-cyan-400 transition">
+                            Categories
+                        </a>
+
+                        <a href="Contact.html" class="block hover:text-cyan-400 transition">
+                            Contact
+                        </a> 
+
+                    </div>
+
+                </div>
+
+                <!-- Categories -->
+                <div>
+
+                    <h3 class="text-lg font-bold text-white mb-5">
+                        Categories
+                    </h3>
+
+                    <div class="space-y-3 text-gray-400 text-sm">
+
+                        <a href="#" class="block hover:text-cyan-400 transition">
+                            Music Events
+                        </a>
+
+                        <a href="#" class="block hover:text-cyan-400 transition">
+                            Tech Conferences
+                        </a>
+
+                        <a href="#" class="block hover:text-cyan-400 transition">
+                            Startup Meetups
+                        </a>
+
+                        <a href="#" class="block hover:text-cyan-400 transition">
+                            Entertainment
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Social -->
+                <div>
+
+                    <h3 class="text-lg font-bold text-white mb-5">
+                        Follow Us
+                    </h3>
+
+                    <div class="flex items-center gap-4">
+
+                        <a href="#"
+                            class="w-12 h-12 rounded-xl glass flex items-center justify-center hover:bg-cyan-500 transition">
+
+                            <i class="fa-brands fa-facebook-f"></i>
+
+                        </a>
+
+                        <a href="#"
+                            class="w-12 h-12 rounded-xl glass flex items-center justify-center hover:bg-pink-500 transition">
+
+                            <i class="fa-brands fa-instagram"></i>
+
+                        </a>
+
+                        <a href="#"
+                            class="w-12 h-12 rounded-xl glass flex items-center justify-center hover:bg-sky-500 transition">
+
+                            <i class="fa-brands fa-twitter"></i>
+
+                        </a>
+
+                        <a href="#"
+                            class="w-12 h-12 rounded-xl glass flex items-center justify-center hover:bg-purple-500 transition">
+
+                            <i class="fa-brands fa-linkedin-in"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Bottom -->
+            <div class="border-t border-white/10 mt-12 pt-6 text-center text-gray-500 text-sm">
+
+                © 2026 EventHub. All Rights Reserved.
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+</body>
+</html>

@@ -14,8 +14,7 @@
     rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
   />
-  <link rel="stylesheet" href="Login.html">
-
+ 
   <style>
     * {
       margin: 0;
@@ -92,35 +91,37 @@
 
 <body class="text-white">
 
-  <!-- Navbar -->
-  <nav class="fixed top-0 left-0 w-full z-50 glass">
-    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <header class="fixed top-0 left-0 w-full z-50 glass">
 
-      <h1 class="text-3xl font-bold gradient-text cursor-pointer">
-        EventSphere
-      </h1>
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
 
-      <ul class="hidden md:flex items-center gap-8 text-gray-300 font-medium">
-        <li class="hover:text-cyan-400 transition duration-300 cursor-pointer">Home</li>
-        
-        <li class="hover:text-cyan-400 transition duration-300 cursor-pointer">Events</li>
-        <li class="hover:text-cyan-400 transition duration-300 cursor-pointer">Categories</li>
-        <li class="hover:text-cyan-400 transition duration-300 cursor-pointer">Contact</li>
-      </ul>
+            <h1 class="text-3xl font-bold gradient-text">
+                EventSphere
+            </h1>
 
-      <div class="flex items-center gap-3">
-  <a href="Login.html">
-        <button class="border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-white transition duration-300 px-5 py-2 rounded-full font-semibold">
-          Login 
-          
-        </button>
-</a>
-        <button class="bg-cyan-500 hover:bg-cyan-400 transition duration-300 px-5 py-2 rounded-full font-semibold shadow-lg">
-          Register
-        </button>
-      </div>
-    </div>
-  </nav>
+            <ul class="hidden md:flex gap-8 text-gray-300 font-medium">
+                <li><a href="eventIndex.html" class="hover:text-cyan-400">Home</a></li>
+                <li><a href="eventpage.html" class="hover:text-cyan-400">Events</a></li>
+                 <li><a href="Tickets.html" class="hover:text-cyan-400">Tickets</a></li>
+                <li><a href="Categories.html" class="hover:text-cyan-400">Categories</a></li>
+                <li><a href="Contact.html" class="hover:text-cyan-400">Contact</a></li>
+            </ul>
+
+            <div class="flex gap-3">
+                <a href="login.html"
+                    class="border border-cyan-400 text-cyan-400 px-5 py-2 rounded-full hover:bg-cyan-400 hover:text-white transition">
+                    Login
+                </a>
+
+                <a href="register.html"
+                    class="bg-cyan-500 px-5 py-2 rounded-full hover:bg-cyan-400 transition">
+                    Register
+                </a>
+            </div>
+
+        </div>
+
+    </header>
 
   <!-- Hero Section -->
   <section class="min-h-screen flex items-center px-6 pt-32 pb-20">
@@ -438,29 +439,149 @@
   </section>
 
   <!-- Footer -->
-  <footer class="border-t border-gray-800 py-10 px-6">
+    <footer class="border-t border-white/10 bg-slate-950/80 backdrop-blur-xl">
 
-    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="max-w-7xl mx-auto px-6 py-7">
 
-      <h2 class="text-3xl font-bold gradient-text">
-        EventSphere
-      </h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10">
 
-      <div class="flex items-center gap-6 text-2xl text-gray-400">
-        <i class="fa-brands fa-instagram hover:text-pink-400 transition duration-300 cursor-pointer"></i>
+                <!-- Brand -->
+                <div>
 
-        <i class="fa-brands fa-linkedin hover:text-cyan-400 transition duration-300 cursor-pointer"></i>
+                    <div class="flex items-center gap-3 mb-5">
 
-        <i class="fa-brands fa-twitter hover:text-blue-400 transition duration-300 cursor-pointer"></i>
+                        <div class="w-11 h-11 rounded-2xl bg-cyan-500 flex items-center justify-center">
+                            <i class="fa-solid fa-calendar-days text-white"></i>
+                        </div>
 
-        <i class="fa-brands fa-youtube hover:text-red-400 transition duration-300 cursor-pointer"></i>
-      </div>
+                        <h2 class="text-2xl font-black text-white">
+                            Event<span class="text-cyan-400">Hub</span>
+                        </h2>
 
-      <p class="text-gray-500 text-center">
-        © 2026 EventSphere. All rights reserved.
-      </p>
-    </div>
-  </footer>
+                    </div>
+
+                    <p class="text-gray-400 leading-relaxed text-sm">
+                        Modern event management platform for discovering concerts,
+                        conferences, workshops, festivals, and networking events.
+                    </p>
+
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+
+                    <h3 class="text-lg font-bold text-white mb-5">
+                        Quick Links
+                    </h3>
+
+                    <div class="space-y-3 text-gray-400 text-sm">
+
+                        <a href="eventIndex.html" class="block hover:text-cyan-400 transition">
+                            Home
+                        </a>
+
+                        <a href="eventpage.html" class="block hover:text-cyan-400 transition">
+                            Events
+                        </a>
+                         <a href="Tickets.html" class="block hover:text-cyan-400 transition">
+                            Tickets
+                        </a>
+
+                        <a href="Categories.html" class="block hover:text-cyan-400 transition">
+                            Categories
+                        </a>
+
+                        <a href="Contact.html" class="block hover:text-cyan-400 transition">
+                            Contact
+                        </a> 
+
+                    </div>
+
+                </div>
+
+                <!-- Categories -->
+                <div>
+
+                    <h3 class="text-lg font-bold text-white mb-5">
+                        Categories
+                    </h3>
+
+                    <div class="space-y-3 text-gray-400 text-sm">
+
+                        <a href="#" class="block hover:text-cyan-400 transition">
+                            Music Events
+                        </a>
+
+                        <a href="#" class="block hover:text-cyan-400 transition">
+                            Tech Conferences
+                        </a>
+
+                        <a href="#" class="block hover:text-cyan-400 transition">
+                            Startup Meetups
+                        </a>
+
+                        <a href="#" class="block hover:text-cyan-400 transition">
+                            Entertainment
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Social -->
+                <div>
+
+                    <h3 class="text-lg font-bold text-white mb-5">
+                        Follow Us
+                    </h3>
+
+                    <div class="flex items-center gap-4">
+
+                        <a href="#"
+                            class="w-12 h-12 rounded-xl glass flex items-center justify-center hover:bg-cyan-500 transition">
+
+                            <i class="fa-brands fa-facebook-f"></i>
+
+                        </a>
+
+                        <a href="#"
+                            class="w-12 h-12 rounded-xl glass flex items-center justify-center hover:bg-pink-500 transition">
+
+                            <i class="fa-brands fa-instagram"></i>
+
+                        </a>
+
+                        <a href="#"
+                            class="w-12 h-12 rounded-xl glass flex items-center justify-center hover:bg-sky-500 transition">
+
+                            <i class="fa-brands fa-twitter"></i>
+
+                        </a>
+
+                        <a href="#"
+                            class="w-12 h-12 rounded-xl glass flex items-center justify-center hover:bg-purple-500 transition">
+
+                            <i class="fa-brands fa-linkedin-in"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Bottom -->
+            <div class="border-t border-white/10 mt-12 pt-6 text-center text-gray-500 text-sm">
+
+                © 2026 EventHub. All Rights Reserved.
+
+            </div>
+
+        </div>
+
+    </footer>
+
 
 </body>
 </html>
